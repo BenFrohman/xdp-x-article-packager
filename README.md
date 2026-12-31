@@ -10,7 +10,7 @@ Books often sit behind a publisher, a store, or a price. XDP's job is to make th
 
 ## Install
 
-Python 3.9 or newer. No other dependencies.
+Python 3.10 or newer. No other dependencies.
 
 ```bash
 git clone https://github.com/BenFrohman/xdp-x-article-packager
@@ -103,7 +103,7 @@ The plugin manifest is `.grok-plugin/plugin.json`.
 python3 -m unittest discover -s tests -v
 ```
 
-The suite uses only synthetic manuscripts written inside the tests and the synthetic sample book in `examples/`. CI runs it on GitHub-hosted `ubuntu-latest` runners with Python 3.9 and 3.12.
+The suite uses only synthetic manuscripts written inside the tests and the synthetic sample book in `examples/`. CI runs it on GitHub-hosted `ubuntu-latest` runners with Python 3.10 and 3.12.
 
 ## License
 
