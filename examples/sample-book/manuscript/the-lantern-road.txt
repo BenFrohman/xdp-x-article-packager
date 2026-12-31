@@ -1,0 +1,34 @@
+Preface
+
+This sample book is synthetic. It exists only to show how XDP splits a manuscript into X Article drafts.
+
+Introduction
+
+Every road needs light. This short sample follows three lanterns from the first spark to the last.
+
+Chapter 1
+The First Lantern
+
+Once there was a road with no lamps, and travelers walked it by memory.
+
+Lighting the Way
+
+- Carry a light.
+- Share the light.
+- Leave it burning for the next traveler.
+
+Chapter 2: The Second Lantern
+
+The road grew longer, and one lantern was no longer enough.
+
+> A lantern is only useful if someone can see it.
+
+1. Walk slowly.
+2. Look back.
+3. Count the lights behind you.
+
+Chapter 3
+
+The Last Lantern
+
+At the end of the road the travelers hung their lanterns together, and the road was never dark again.

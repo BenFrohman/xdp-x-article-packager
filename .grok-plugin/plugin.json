@@ -1,0 +1,22 @@
+{
+  "name": "xdp",
+  "version": "1.0.0",
+  "description": "XDP packages any book manuscript (.txt, .md, or .docx) into X Article drafts, one per chapter, so anyone can publish a book openly, free and ungated. Standard-library Python CLI with a key scan; drafts only, no network calls, never posts and never publishes.",
+  "author": {
+    "name": "Benjamin Stanley Frohman",
+    "url": "https://github.com/BenFrohman"
+  },
+  "homepage": "https://github.com/BenFrohman/xdp-x-article-packager",
+  "repository": "https://github.com/BenFrohman/xdp-x-article-packager",
+  "license": "MIT",
+  "keywords": [
+    "xdp",
+    "xdp articles",
+    "book to x articles",
+    "x article drafts"
+  ],
+  "skills": [
+    "./skills/xdp-package",
+    "./skills/xdp-publish"
+  ]
+}
